@@ -1,0 +1,8 @@
+RECURSOS GRÁFICOS – MEMORY GAME
+
+Videojuegos: imágenes reutilizadas del proyecto myapp8_memory_game-master entregado por el profesor. Se conservan sus gráficos originales; sus derechos corresponden a sus autores. No se ha verificado su licencia individual.
+
+Animales y espacio: imágenes rasterizadas de los glifos de Noto Color Emoji, proyecto Noto Emoji de Google. https://github.com/googlefonts/noto-emoji
+Copyright 2013–2017 Google Inc. y colaboradores. Consulta la información de licencias adjunta. No se distribuye ningún archivo de fuente.
+
+Cambio respecto a la propuesta inicial: card_7 de videojuegos utiliza snake.png, ya que el proyecto no contiene Pac-Man.
